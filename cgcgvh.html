@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aksa Anna Denzil Portfolio</title>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f172a, #1e293b);
+  color: #e2e8f0;
+  transition: 0.3s;
+}
+
+body.light {
+  background: #f5f7fa;
+  color: #111;
+}
+
+/* Navbar */
+header {
+  position: sticky;
+  top: 0;
+  background: #020617;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover { color: #38bdf8; }
+
+.toggle {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  object-fit: cover;
+}
+
+.typing {
+  color: #38bdf8;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* Sections */
+section {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+  scroll-margin-top: 80px;
+}
+
+/* Card */
+.card {
+  background: #020617;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+body.light .card {
+  background: white;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.skill-box {
+  background: #111827;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+body.light .skill-box {
+  background: #eee;
+}
+
+.skill-box h4 {
+  color: #38bdf8;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 15px;
+  background: #38bdf8;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+  margin: 5px;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #020617;
+}
+
+body.light footer { background: #ddd; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="toggle" onclick="toggleMode()">🌙</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="photo.jpg" alt="Aksa Photo">
+
+  <h1>Aksa Anna Denzil</h1>
+
+  <p class="typing" id="typing"></p>
+
+  <a href="#about" class="btn">About</a>
+  <a href="#skills" class="btn">Skills</a>
+  <a href="#projects" class="btn">Project</a>
+  <a href="#contact" class="btn">Contact</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am Aksa Anna Denzil, a B.Tech Computer Science student at Vimal Jyothi Engineering College, Chemperi (2025–2029 batch).
+      I am passionate about technology and have a strong interest in web development and programming.
+    </p>
+    <p>
+      I enjoy learning new tools and technologies, and I actively work on improving my problem-solving skills.
+      I like building projects that help me understand real-world applications of technology.
+    </p>
+    <p>
+      My goal is to become a skilled software developer by continuously learning and gaining practical experience.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="card">
+    <h2>Skills & Expertise</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-box">
+        <h4>💻 Technical Skills</h4>
+        <ul>
+          <li>Python</li>
+          <li>C Programming</li>
+          <li>HTML</li>
+          <li>Web Development</li>
+          <li>PowerPoint</li>
+        </ul>
+      </div>
+
+      <div class="skill-box">
+        <h4>🧠 Soft Skills</h4>
+        <ul>
+          <li>Communication</li>
+          <li>Leadership</li>
+          <li>Problem Solving</li>
+          <li>Adaptability</li>
+          <li>Continuous Learning</li>
+        </ul>
+      </div>
+
+      <div class="skill-box">
+        <h4>🌐 Languages</h4>
+        <ul>
+          <li>English</li>
+          <li>Malayalam</li>
+          <li>Hindi</li>
+        </ul>
+      </div>
+
+      <div class="skill-box">
+        <h4>🏫 Membership</h4>
+        <ul>
+          <li>IEEE Member</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT -->
+<section id="projects">
+  <div class="card">
+    <h2>Projects</h2>
+
+    <h3>SkillStreak – Build Skills Through Daily Challenges</h3>
+
+    <p>
+      SkillStreak is a mobile application designed to help users develop skills through consistent daily practice.
+      It provides structured challenges that gradually improve abilities over time.
+    </p>
+
+    <p>
+      The app includes features such as streak tracking, leaderboards, and achievements to motivate users.
+      It also allows users to build a portfolio of their work and track their progress effectively.
+    </p>
+
+    <a href="https://tinyurl.com/skillstreak" target="_blank" class="btn">
+      View Prototype
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="card">
+    <h2>Contact</h2>
+
+    <p>
+  <a href="mailto:aksaannadenzil1@gmail.com" class="btn">
+    <i class="fa-solid fa-envelope"></i> Email
+  </a>
+</p>
+
+    <p>
+      <a href="https://github.com/AKSA-ANNA" target="_blank" class="btn">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+
+      <a href="https://www.linkedin.com/in/aksa-anna-denzil-392010380" target="_blank" class="btn">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Aksa</p>
+</footer>
+
+<script>
+// Typing Animation
+const text = "Hi, I'm Aksa – Future Developer";
+let i = 0;
+function typing() {
+  if (i < text.length) {
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing, 80);
+  }
+}
+typing();
+
+// Dark Mode Toggle
+function toggleMode() {
+  document.body.classList.toggle("light");
+}
+</script>
+
+</body>
+</html>
